@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Khutso Sentsho
 
-Data Engineer / BI Consultant based in Johannesburg, South Africa, currently delivering Snowflake data warehousing, ETL/ELT pipelines and BI reporting for enterprise clients as a **Jr Data Associate Consultant** at Expeditus. I build Kimball-style dimensional warehouses in Snowflake, Matillion and SSIS pipelines, Snowflake DevOps/CI-CD on Azure DevOps, and MicroStrategy/Power BI dashboards - and in my own time I build machine learning projects across quantitative finance, sports analytics and NLP.
+Data Engineer / BI Consultant based in South Africa, with experience delivering Snowflake data warehousing, ETL/ELT pipelines and BI reporting for enterprise clients as a **Junior Data Consultant** at Expeditus. I've built Kimball-style dimensional warehouses in Snowflake, Matillion and SSIS pipelines, Snowflake DevOps/CI-CD on Azure DevOps, and MicroStrategy/Power BI dashboards - and in my own time I build machine learning projects across quantitative finance, sports analytics and NLP.
 
-- 🔭 Currently building Snowflake data warehouses and CI/CD pipelines for enterprise clients, and working toward my **SnowPro Core Certification**
+- 🔭 Working toward my **SnowPro Core Certification**, with AZ-400 (Microsoft Certified: DevOps Engineer Expert) next
 - 🎓 Studying towards a BComputing (Data Science) at Belgium Campus ITversity
 - 🧠 Completed Snowflake University Hands-On Essentials (Badges 1-6) and the Snowflake Level Up tracks (Foundations, Administration, Snowpark, Specialty)
 - 🛠️ Comfortable across the full data stack: SQL/Snowflake SQL, Python, ETL/ELT tooling, CI/CD, and BI reporting
